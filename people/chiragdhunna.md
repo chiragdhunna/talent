@@ -7,7 +7,7 @@ open_to: full-time
 work_mode: hybrid, on-site
 location: Pune, India
 timezone: UTC+5:30
-areas: Java, Spring Boot, Python, FastAPI, AI agents, RAG, REST APIs, AWS, Azure, SQL, Redis
+areas: Java, Spring Boot, Python, FastAPI, AI agents, RAG, AWS, SQL
 links: https://chiragdhunna.github.io, https://www.linkedin.com/in/chiragdhunna
 ---
 
